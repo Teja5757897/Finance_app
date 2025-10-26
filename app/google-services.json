@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1035348680129",
+    "project_id": "teja9743641075",
+    "storage_bucket": "teja9743641075.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1035348680129:android:5178ecf5a5b1570ad86340",
+        "android_client_info": {
+          "package_name": "com.example.elite"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCewg8CFfa6N-pUdy6q2vhAG81F_NHQ8lE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
